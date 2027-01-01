@@ -185,6 +185,7 @@ header {
     width: 200px;
     height: auto;
     margin: 2.5rem;
+    image-orientation: from-image;
 }
 
 .category-crochet {
@@ -207,17 +208,7 @@ header {
     width: 200px;
     height: auto;
     margin: 2.5rem;
-}
-
-.category-programming  img{
-    width: 200px;
-    height: auto;
-    margin: 2.5rem;
-}
-
-.category-programming {
-    text-align: center;
-    margin-top: 4rem;
+    image-orientation: from-image;
 }
 
 .rezins {
@@ -235,6 +226,7 @@ header {
     width: 200px;
     height: auto;
     margin: 2.5rem;
+    image-orientation: from-image;
 }
 
 .back {
