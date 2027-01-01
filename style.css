@@ -321,3 +321,9 @@ header {
     }
 }
 
+@media screen and (max-width: 600px) {
+    .title {
+        padding-top: 130px;
+    }
+}
+
