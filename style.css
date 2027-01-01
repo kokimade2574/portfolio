@@ -278,7 +278,7 @@ header {
     /* メインビジュアル */
     .mainvisual {
         flex-direction: column;
-        padding: 130px;
+        padding: 40px;
         text-align: center;
     }
 
