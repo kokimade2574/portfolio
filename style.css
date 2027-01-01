@@ -327,3 +327,13 @@ header {
     }
 }
 
+@media screen and (max-width: 600px) {
+
+    /* タイトルとメインビジュアルの距離 */
+    .mainvisual {
+        margin-top: 80px;
+        margin-bottom: 30px;
+        padding: 20px;
+    }
+
+}
