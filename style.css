@@ -278,8 +278,12 @@ header {
     /* メインビジュアル */
     .mainvisual {
         flex-direction: column;
-        padding: 20px 0;
+        padding: 100px;
         text-align: center;
+    }
+
+    .mainvisual p {
+        font-size: 13.3px;
     }
 
     .aicon {
